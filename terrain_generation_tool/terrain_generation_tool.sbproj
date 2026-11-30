@@ -2,14 +2,19 @@
   "Title": "Terrain Generation Tool",
   "Type": "game",
   "Org": "local",
+  "OrgTitle": null,
   "Ident": "terrain_generation_tool",
   "Schema": 1,
   "IncludeSourceFiles": false,
   "Resources": null,
+  "PublishUsedAssetsOnly": false,
   "PackageReferences": [],
   "EditorReferences": null,
   "Mounts": null,
   "IsStandaloneOnly": false,
+  "AI": {
+    "EnableMcpCommunication": true
+  },
   "Metadata": {
     "MaxPlayers": 64,
     "MinPlayers": 1,
