@@ -1,14 +1,20 @@
 {
   "Maps": {
-    "$blob": "438a3491-22a5-8701-91ac-526d64ed23f8"
+    "$blob": "75823b39-c3e6-840f-b4dc-91fe2353ad52"
   },
   "Resolution": 512,
   "TerrainSize": 20000,
   "TerrainHeight": 5000,
   "Materials": [
-    "materials/ground/ground001_1k/ground001_1k.tmat",
-    "materials/ground/ground016_1k/ground016_1k.tmat",
-    "materials/ground/ground026_1k/ground026_1k.tmat"
+    "materials/ground/ground005_1k/ground005_1k.tmat",
+    "materials/ground/ground107_1k/ground107_1k.tmat",
+    "materials/ground/ground050_1k/ground050_1k.tmat",
+    "materials/ground/ground017_1k/ground017_1k.tmat",
+    "materials/ground/ground074_1k/ground074_1k.tmat",
+    "materials/ground/ground088_1k/ground088_1k.tmat",
+    "materials/ground/ground058_1k/ground058_1k.tmat",
+    "materials/ground/ground043_1k/ground043_1k.tmat",
+    "materials/ground/ground030_1k/ground030_1k.tmat"
   ],
   "MaterialSettings": {
     "HeightBlendEnabled": true,
